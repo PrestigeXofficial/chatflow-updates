@@ -3,5 +3,14 @@
   <channel>
     <title>chatFlow</title>
     <description>chatFlow Updates</description>
+    <item>
+      <title>chatFlow 1.0</title>
+      <pubDate>Tue, 20 Oct 2026 06:11:53 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <enclosure url="https://pub-640b4dccc4ed482683f09c1e96772e09.r2.dev/updates/macos/chatFlow-1.0-1.dmg" length="742050741" type="application/octet-stream" sparkle:edSignature="aY7Ml/bNvLPV7IGp5lFdJv7TvXE+IHuD787okJ0BwbbbKZda2LRfG2sY0+y4gnBBIfojtB7dSzXRV+/y5rLzBg=="/>
+    </item>
     </channel>
 </rss>
