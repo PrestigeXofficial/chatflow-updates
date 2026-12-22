@@ -5,6 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>chatFlow</title>
     <description>chatFlow Updates</description>
     <item>
+      <title>chatFlow 1.0.1</title>
+      <pubDate>Tue, 22 Dec 2026 05:31:05 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <enclosure url="https://dl.chatflow.fast/updates/macos/chatFlow-1.0.1-2.dmg" length="659533368" type="application/octet-stream" sparkle:edSignature="zxrETn+D0Vn5bsYyWnmmRK4g0ili2Y6fGgNukZSSjFHe5a9R8B+dmGdMXpoaI/E3M31QAl2w/aJR1hS+rFKGBw=="/>
+    </item>
+    <item>
       <title>chatFlow 1.0</title>
       <pubDate>Tue, 20 Oct 2026 06:11:53 +0000</pubDate>
       <sparkle:version>1</sparkle:version>
@@ -15,6 +24,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +SIM2w7DI9vfRcPsjT1StNXBm3gnKACW7R5PWH742Z8TlQ/dtfbNbqLATYNLRSaHBijC+d7/QFe9PkMfqN6PAw==
-length: 1123
+edSignature: /RNri3/uXs78YwgiCwuheXjSUPiAnqz+9LUZ1xKFUVLha9K7Rq7wkIiStTdTwqfcpUlp7EAxubhfX2KQf9qeAg==
+length: 1726
 -->
